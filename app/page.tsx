@@ -1,4 +1,3 @@
-// app/notes/page.tsx
 
 const Home = () => {
   return (
